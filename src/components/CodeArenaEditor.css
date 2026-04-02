@@ -1,0 +1,178 @@
+/* ===================== */
+/* PAGE */
+/* ===================== */
+.editor-page {
+  height: 100vh;
+  background: #f5f7fb;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===================== */
+/* LANGUAGE BAR */
+/* ===================== */
+.language-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+  background-color: #ffffff;
+}
+
+/* Python pill */
+.language-pill {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background-color: #f4f6fb;
+  padding: 12px 20px;
+  border-radius: 14px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.language-name {
+  color: #000000;
+}
+
+.refresh-icon {
+  font-size: 18px;
+  cursor: pointer;
+  color: #3b3f8c;
+}
+
+/* Right-side icons */
+.right-icons {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.icon {
+  font-size: 22px;
+  cursor: pointer;
+  color: #3b3f8c;
+}
+
+/* ===================== */
+/* MAIN LAYOUT */
+/* ===================== */
+.editor-container {
+  display: flex;
+  flex: 1;
+  padding: 20px;
+  gap: 16px;
+}
+
+/* ===================== */
+/* CODE EDITOR */
+/* ===================== */
+.code-editor {
+  flex: 2;
+  background: #2d2d2d;
+  border-radius: 14px;
+  display: flex;
+  overflow: hidden;
+}
+
+.line-numbers {
+  background: #252525;
+  color: #bcbcbc;
+  padding: 14px;
+  text-align: right;
+}
+
+.line-numbers span {
+  display: block;
+  height: 22px;
+}
+
+.code-area {
+  color: #ffffff;
+  padding: 14px;
+  font-family: monospace;
+  font-size: 14px;
+  line-height: 22px;
+  white-space: pre;
+  flex: 1;
+}
+
+/* ===================== */
+/* CONSOLE */
+/* ===================== */
+.console {
+  flex: 1;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.console h3 {
+  margin-bottom: 10px;
+}
+
+.console-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.console-tabs button {
+  flex: 1;
+  padding: 6px;
+  border: none;
+  background: #e5e7eb;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.console-tabs .active {
+  background: white;
+  font-weight: 600;
+}
+
+.console-body {
+  background: #f9fafb;
+  height: 100%;
+  border-radius: 10px;
+  padding: 12px;
+  color: #555;
+}
+
+/* ===================== */
+/* RUN / SUBMIT SECTION */
+/* ===================== */
+.action-panel {
+  margin: 40px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 24px;
+}
+
+.run-btn {
+  background-color: #d63a3a;
+  color: white;
+  border: none;
+  padding: 20px 42px;
+  border-radius: 24px;
+  font-size: 24px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.submit-btn {
+  background-color: #3b3f8c;
+  color: white;
+  border: none;
+  padding: 20px 42px;
+  border-radius: 24px;
+  font-size: 24px;
+  font-weight: 600;
+  cursor: pointer;
+}

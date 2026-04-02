@@ -1,0 +1,62 @@
+/* PAGE */
+.cq-page {
+  background-color: #ffffff;
+  padding: 40px 20px 80px;
+}
+
+/* TITLE */
+.cq-title {
+  text-align: center;
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.cq-red {
+  color: #e41f3a;
+}
+
+.cq-blue {
+  color: #363f8f;
+}
+
+/* CARD */
+.cq-card {
+  max-width: 1100px;
+  margin: 0 auto;
+  background-color: #f4f6fb;
+  border-radius: 22px;
+  padding: 40px;
+}
+
+/* QUESTION TITLE */
+.cq-question-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+/* SECTION HEADINGS */
+.cq-heading {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 22px 0 10px;
+}
+
+/* TEXT */
+.cq-text {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #000000;
+}
+
+.cq-text li {
+  margin-bottom: 6px;
+}
+
+/* FOOTER */
+.cq-footer {
+  margin-top: 30px;
+  font-size: 14px;
+  color: #444;
+}
